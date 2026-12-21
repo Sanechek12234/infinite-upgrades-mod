@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.sanechek.infiniteupgrades.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "infinite_upgrades.refmap.json",
+  "mixins": [
+    "CraftingResultSlotMixin",
+    "ItemMiningSpeedMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
