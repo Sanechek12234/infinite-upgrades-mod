@@ -1,0 +1,7 @@
+{
+  "item.infinite_upgrades.triple_pick": "Тройная кирка",
+  "item.infinite_upgrades.vein_ripper": "Разрушитель жил",
+
+  "tooltip.infinite_upgrades.triple_pick": "Добывает область 3x3 перед игроком.",
+  "tooltip.infinite_upgrades.vein_ripper": "Добывает до 64 соседних блоков одной руды."
+}
