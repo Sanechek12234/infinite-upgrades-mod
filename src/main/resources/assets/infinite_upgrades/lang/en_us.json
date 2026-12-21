@@ -1,0 +1,7 @@
+{
+  "item.infinite_upgrades.triple_pick": "Triple Pick",
+  "item.infinite_upgrades.vein_ripper": "Vein Ripper",
+
+  "tooltip.infinite_upgrades.triple_pick": "Breaks a 3x3 area of pickaxe-mineable blocks.",
+  "tooltip.infinite_upgrades.vein_ripper": "Mines up to 64 connected blocks of the same ore."
+}
