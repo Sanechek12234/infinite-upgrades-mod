@@ -1,0 +1,33 @@
+{
+  "item.infinite_upgrades.triple_pick": "Triple Pick",
+  "item.infinite_upgrades.vein_ripper": "Vein Ripper",
+
+  "tooltip.infinite_upgrades.triple_pick": "Breaks a 3x3 area of pickaxe-mineable blocks.",
+  "tooltip.infinite_upgrades.vein_ripper": "Mines connected blocks of the same ore.",
+
+  "tooltip.infinite_upgrades.level": "Upgrade level: %s",
+  "tooltip.infinite_upgrades.durability": "Durability bonus: +%s%%",
+  "tooltip.infinite_upgrades.mining_speed": "Mining speed: +%s%%",
+
+  "tooltip.infinite_upgrades.perk_3x3": "Ability: 3x3 mining",
+  "tooltip.infinite_upgrades.perk_vein": "Ability: vein mining",
+  "tooltip.infinite_upgrades.perk_autosmelt": "Ability: metal auto-smelting",
+  "tooltip.infinite_upgrades.perk_magnet": "Ability: item attraction",
+
+  "tooltip.infinite_upgrades.armor_bonus": "Improved defense and knockback resistance",
+  "tooltip.infinite_upgrades.shield_bonus": "Improved durability and knockback resistance",
+  "tooltip.infinite_upgrades.elytra_bonus": "Improved movement speed",
+
+  "message.infinite_upgrades.crafted": "Upgrade crafted: %s. Total world upgrades: %s",
+
+  "command.infinite_upgrades.title": "=== INFINITE UPGRADES ===",
+  "command.infinite_upgrades.supported": "Supported: tools, armor, shields and elytra.",
+  "command.infinite_upgrades.total": "Total world upgrades: %s",
+  "command.infinite_upgrades.dragon_level": "Dragon scaling level: %s/%s",
+  "command.infinite_upgrades.dragon_health": "Dragon health bonus: +%s%%",
+  "command.infinite_upgrades.dragon_damage": "Dragon damage attribute bonus: +%s%%",
+  "command.infinite_upgrades.next_material": "Material for first upgrade: %s",
+  "command.infinite_upgrades.player_only": "This command is only available to players.",
+  "command.infinite_upgrades.invalid_item": "Hold a supported item in your main hand.",
+  "command.infinite_upgrades.set_success": "Set level %s for %s."
+}
