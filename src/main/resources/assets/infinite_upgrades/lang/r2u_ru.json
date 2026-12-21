@@ -1,0 +1,33 @@
+{
+  "item.infinite_upgrades.triple_pick": "Тройная кирка",
+  "item.infinite_upgrades.vein_ripper": "Разрушитель жил",
+
+  "tooltip.infinite_upgrades.triple_pick": "Добывает область 3x3 перед игроком.",
+  "tooltip.infinite_upgrades.vein_ripper": "Добывает соседние блоки одной руды.",
+
+  "tooltip.infinite_upgrades.level": "Уровень улучшения: %s",
+  "tooltip.infinite_upgrades.durability": "Бонус прочности: +%s%%",
+  "tooltip.infinite_upgrades.mining_speed": "Скорость добычи: +%s%%",
+
+  "tooltip.infinite_upgrades.perk_3x3": "Способность: добыча 3x3",
+  "tooltip.infinite_upgrades.perk_vein": "Способность: добыча рудной жилы",
+  "tooltip.infinite_upgrades.perk_autosmelt": "Способность: автоплавка металлов",
+  "tooltip.infinite_upgrades.perk_magnet": "Способность: притягивание предметов",
+
+  "tooltip.infinite_upgrades.armor_bonus": "Улучшенная защита и сопротивление отбрасыванию",
+  "tooltip.infinite_upgrades.shield_bonus": "Улучшенная прочность и сопротивление отбрасыванию",
+  "tooltip.infinite_upgrades.elytra_bonus": "Улучшенная скорость передвижения",
+
+  "message.infinite_upgrades.crafted": "Улучшение создано: %s. Всего улучшений в мире: %s",
+
+  "command.infinite_upgrades.title": "=== INFINITE UPGRADES ===",
+  "command.infinite_upgrades.supported": "Поддерживаются: инструменты, броня, щиты и элитры.",
+  "command.infinite_upgrades.total": "Всего улучшений в мире: %s",
+  "command.infinite_upgrades.dragon_level": "Уровень усиления дракона: %s/%s",
+  "command.infinite_upgrades.dragon_health": "Бонус здоровья дракона: +%s%%",
+  "command.infinite_upgrades.dragon_damage": "Бонус атрибута урона дракона: +%s%%",
+  "command.infinite_upgrades.next_material": "Материал для первого улучшения: %s",
+  "command.infinite_upgrades.player_only": "Команда доступна только игроку.",
+  "command.infinite_upgrades.invalid_item": "Возьми поддерживаемый предмет в главную руку.",
+  "command.infinite_upgrades.set_success": "Установлен уровень %s для предмета %s."
+}
